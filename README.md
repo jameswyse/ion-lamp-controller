@@ -6,6 +6,10 @@ A modern web application for controlling LAVA ION Bluetooth LED lamps. Built wit
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?style=flat-square&logo=tailwind-css)
 
+<p align="center">
+  <img src="public/screenshot.png" alt="ION Lamp Controller Screenshot" width="400">
+</p>
+
 ## Features
 
 - 🎨 **Multiple Moods**: Control 19+ different lighting moods (Rainbow, Flame, Digital Rain, etc.)
