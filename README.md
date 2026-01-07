@@ -274,7 +274,6 @@ This project is based on the [ionode](https://github.com/lavallc/ionode) library
 - [ION Kickstarter Campaign](https://www.kickstarter.com/projects/lavallc/ion-a-music-detecting-mood-light-with-bluetooth-lo) - The original 2014 crowdfunding campaign that brought the ION lamp to life
 - [ionode](https://github.com/lavallc/ionode) - Original Node.js library for ION lamps
 - [@abandonware/noble](https://github.com/abandonware/noble) - BLE library for Node.js
-- [LAVA](https://www.lavalamp.com/) - ION lamp manufacturer
 
 ## Related Documentation
 
